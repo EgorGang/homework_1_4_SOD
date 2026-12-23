@@ -1,0 +1,6 @@
+services:
+  clean:
+    build: .
+    volumes:
+      - ./data:/app/data
+    command: python src/clean.py
